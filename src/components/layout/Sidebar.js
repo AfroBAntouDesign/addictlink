@@ -7,7 +7,7 @@ import { signOut, useSession } from 'next-auth/react';
 import {
   FaHome, FaUserMd, FaCalendarAlt, FaFileMedical,
   FaPills, FaBoxes,FaBook,  FaUsers, FaBuilding, FaHandshake,FaPrescriptionBottleAlt,
-  FaSignOutAlt, FaClipboardList, FaInbox, FaChartLine, FaTimes, FaShieldAlt,
+  FaSignOutAlt, FaClipboardList, FaInbox, FaFlask, FaChartLine, FaTimes, FaShieldAlt,
 } from 'react-icons/fa';
 
 const MENUS = {
@@ -31,8 +31,7 @@ const MENUS = {
   { href: '/expert/patients', label: 'Patients', icon: FaUsers },
   { href: '/expert/ordonnances', label: 'Ordonnances', icon: FaFileMedical },
   { href: '/expert/ressources', label: 'Ressources', icon: FaFileMedical },
-  // ❌ Supprimez la ligne suivante qui fait doublon
-  // { href: '/expert/patients', label: 'Patients', icon: FaUsers },
+  { href: '/expert/demandes-analyse', label: "Demandes d'analyses", icon: FaClipboardList },
 ],
   centre: [
         { href: '/', label: 'Accueil', icon: FaHome },
@@ -48,11 +47,16 @@ const MENUS = {
     { href: '/pharmacie/ordonnances', label: 'Ordonnances', icon: FaFileMedical },
     { href: '/pharmacie/notifications', label: 'Notifications', icon: FaInbox },
   ],
+  laboratoire: [
+    { href: '/laboratoire/dashboard', label: 'Tableau de bord', icon: FaHome },
+    { href: '/laboratoire/demandes', label: "Demandes d'analyses", icon: FaClipboardList },
+  ],
   admin: [
     { href: '/admin/dashboard', label: 'Tableau de bord', icon: FaHome },
     { href: '/admin/users', label: 'Utilisateurs', icon: FaUsers },
     { href: '/admin/centres', label: 'Centres', icon: FaBuilding },
     { href: '/admin/ressources', label: 'Ressources', icon: FaBook },
+    { href: '/admin/analyses', label: 'Analyses', icon: FaFlask },
     { href: '/admin/parametres', label: 'Paramètres', icon: FaShieldAlt },
   ],
 };

@@ -1,7 +1,7 @@
 import mongoose from 'mongoose';
 import bcrypt from 'bcryptjs';
 
-const ROLES = ['patient', 'expert', 'centre', 'pharmacie', 'admin', 'partenaire', 'gouvernement'];
+const ROLES = ['patient', 'expert', 'centre', 'pharmacie', 'laboratoire', 'admin', 'partenaire', 'gouvernement'];
 
 const UserSchema = new mongoose.Schema(
   {
