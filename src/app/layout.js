@@ -2,8 +2,9 @@ import Providers from '@/components/Providers';
 import './globals.css';
 
 export const metadata = {
-  title: 'SEVRAGE +',
-  description: "Application d'accompagnement des jeunes atteints d'addiction",
+  title: "Addict'Link",
+  description:
+    "Plateforme nationale de coordination des soins en addictologie au Cameroun",
 };
 
 export default function RootLayout({ children }) {

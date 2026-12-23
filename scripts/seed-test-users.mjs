@@ -26,6 +26,7 @@ async function seed() {
     { email: 'centre1@test.cm', nom: 'Centre Espoir', prenom: 'Yaoundé', role: 'centre' },
     { email: 'pharma1@test.cm', nom: 'Pharmacie du Centre', prenom: 'Douala', role: 'pharmacie' },
     { email: 'labo1@test.cm', nom: 'Laboratoire Central', prenom: 'Yaoundé', role: 'laboratoire' },
+    { email: 'parent1@test.cm', nom: 'Mbarga', prenom: 'Parent', role: 'parent' },
   ];
 
   for (const u of users) {

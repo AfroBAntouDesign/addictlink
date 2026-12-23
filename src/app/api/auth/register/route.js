@@ -38,12 +38,12 @@ export async function POST(request) {
     }
 
     // Rôles autorisés à l'inscription publique
-    const rolesAutorises = ['patient', 'expert', 'centre', 'pharmacie', 'partenaire'];
+    const rolesAutorises = ['patient', 'expert', 'centre', 'pharmacie', 'laboratoire', 'parent', 'partenaire'];
     const roleFinal = rolesAutorises.includes(role) ? role : 'patient';
 
     // Champs spécifiques aux centres et pharmacies
     const extraFields = {};
-    if ((roleFinal === 'centre' || roleFinal === 'pharmacie') && adresse) {
+    if ((roleFinal === 'centre' || roleFinal === 'pharmacie' || roleFinal === 'laboratoire') && adresse) {
       extraFields.adresse = adresse;
     }
 

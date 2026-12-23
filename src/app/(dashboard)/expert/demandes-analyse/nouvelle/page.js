@@ -16,12 +16,10 @@ export default function NouvelleDemandeAnalysePage() {
   const [error, setError] = useState('');
 
   useEffect(() => {
-    fetch('/api/experts')
-      .then((r) => r.json())
-      .then(() => fetch('/api/expert/patients'))
+    fetch('/api/expert/patients')
       .then((r) => r.json())
       .then((d) => {
-        setPatients(Array.isArray(d?.patients) ? d.patients : Array.isArray(d) ? d : []);
+        setPatients(Array.isArray(d?.patients) ? d.patients : []);
         setLoadingPatients(false);
       })
       .catch(() => setLoadingPatients(false));

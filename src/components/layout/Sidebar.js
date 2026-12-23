@@ -19,6 +19,7 @@ const MENUS = {
   { href: '/patient/check-ins', label: 'Check-ins', icon: FaClipboardList },
   { href: '/patient/exercices', label: 'Exercices', icon: FaChartLine },
   { href: '/patient/ordonnances', label: 'Ordonnances', icon: FaPrescriptionBottleAlt },
+  { href: '/patient/analyses', label: 'Mes analyses', icon: FaFlask },
   { href: '/patient/programmes', label: 'Programmes', icon: FaBuilding },
   { href: '/patient/admissions', label: 'Mes candidatures', icon: FaClipboardList },
   { href: '/patient/ressources', label: 'Ressources', icon: FaBook },
@@ -50,6 +51,10 @@ const MENUS = {
   laboratoire: [
     { href: '/laboratoire/dashboard', label: 'Tableau de bord', icon: FaHome },
     { href: '/laboratoire/demandes', label: "Demandes d'analyses", icon: FaClipboardList },
+  ],
+  parent: [
+    { href: '/parent/dashboard', label: 'Tableau de bord', icon: FaHome },
+    { href: '/parent/enfants', label: 'Mes enfants', icon: FaUsers },
   ],
   admin: [
     { href: '/admin/dashboard', label: 'Tableau de bord', icon: FaHome },

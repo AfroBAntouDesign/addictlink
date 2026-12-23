@@ -11,6 +11,8 @@ const DASHBOARDS = {
   expert: '/expert/dashboard',
   centre: '/centre/dashboard',
   pharmacie: '/pharmacie/dashboard',
+  laboratoire: '/laboratoire/dashboard',
+  parent: '/parent/dashboard',
   admin: '/admin/dashboard',
   partenaire: '/partenaire/dashboard',
   gouvernement: '/gouvernement/dashboard',

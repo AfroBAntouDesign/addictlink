@@ -1,7 +1,7 @@
 import mongoose from 'mongoose';
 import bcrypt from 'bcryptjs';
 
-const ROLES = ['patient', 'expert', 'centre', 'pharmacie', 'laboratoire', 'admin', 'partenaire', 'gouvernement'];
+const ROLES = ['patient', 'expert', 'centre', 'pharmacie', 'laboratoire', 'parent', 'admin', 'partenaire', 'gouvernement'];
 
 const UserSchema = new mongoose.Schema(
   {
@@ -45,6 +45,13 @@ const UserSchema = new mongoose.Schema(
     actif: { type: Boolean, default: true },
     // Pour les centres et pharmacies
     adresse: { type: String, default: '' },
+    // Parent tuteur du patient (si le compte est suivi par un parent)
+    parent: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: 'User',
+      default: null,
+      index: true,
+    },
     localisation: {
       type: {
         type: String,
